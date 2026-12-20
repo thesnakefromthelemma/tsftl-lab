@@ -1,1 +1,0 @@
-Low-level (i.e., representation polymorphic) manual/linear (i.e., non-GC) memory managment.
