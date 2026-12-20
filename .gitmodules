@@ -1,0 +1,3 @@
+[submodule "llmlmm"]
+	path = llmlmm
+	url = git@github.com:thesnakefromthelemma/llmlmm.git
